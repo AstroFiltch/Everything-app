@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Kotlin build metadata
+.kotlin/
+
+# Credentials and keystrokes that must never be committed
+*.jks
+*.keystore
+keystore.properties
+
+# Lint reports
+lint-baseline.xml
+gradle-wrapper.jar
