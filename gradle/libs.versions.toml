@@ -15,7 +15,7 @@ biometric = "1.1.0"
 zxing = "3.5.3"
 mlkitText = "16.0.1"
 junit = "4.13.2"
-coroutinesTest = "1.9.0"
+coroutinesTest = "1.11.0"
 orgJson = "20240303"
 
 [libraries]
