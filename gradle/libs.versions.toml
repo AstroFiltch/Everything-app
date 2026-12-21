@@ -16,7 +16,7 @@ zxing = "3.5.3"
 mlkitText = "16.0.1"
 junit = "4.13.2"
 coroutinesTest = "1.11.0"
-orgJson = "20240303"
+orgJson = "20261213"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
